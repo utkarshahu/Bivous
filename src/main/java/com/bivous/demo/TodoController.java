@@ -14,7 +14,7 @@ public class TodoController {
     @Autowired
     private TodoService todoService;
 
-    //create a todo
+    // API to create all todos
     @PostMapping
     public Todo createTodo(@RequestBody Todo todo){
 //        create todo
@@ -22,7 +22,7 @@ public class TodoController {
     }
 
 
-//    get all todo
+//  API to get all todos
     @GetMapping
     public List<Todo> getAll(){
         return todoService.getList();
