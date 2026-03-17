@@ -22,7 +22,7 @@ public class TodoController {
     }
 
 
-    //get all todo
+//    get all todo
     @GetMapping
     public List<Todo> getAll(){
         return todoService.getList();
